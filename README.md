@@ -1,14 +1,12 @@
-MPU6050-Based Inertial Measurement and Orientation Tracking System
+##MPU6050-Based Inertial Orientation Tracking and Self Leveling Platform
 
 A progressive embedded systems project using the MPU6050 accelerometer and gyroscope to estimate orientation, process motion data, and visualise sensor measurements using Python.
 
 Project Overview
 
-This project explores inertial measurement and orientation tracking using an MPU6050 sensor interfaced with an Arduino Uno.
+An Arduino-based inertial measurement and orientation tracking system that combines MPU6050 sensor fusion, single-axis servo-based tilt compensation, ultrasonic distance measurement and real-time Python visualization.
 
-The development is divided into three stages, beginning with raw sensor acquisition and progressing towards orientation estimation and real-time data visualisation.
-
-Additional components, including an SG90 servo motor, HC-SR04 ultrasonic sensor and I2C LCD, are incorporated into the integrated platform prototype.
+The project progresses through three development stages: raw sensor acquisition, complementary filter-based orientation estimation, and interactive motion visualization using live serial data, recorded logs and synthetic test data.
 
 Development Stages
 
@@ -67,7 +65,11 @@ Implementation:
 - Visualised roll and pitch over time.
 - Plotted servo position and ultrasonic distance.
 - Created an animated representation of the tilted sensor board and platform.
+### Visualization Output
 
+![Python Visualization 1](Ardunio/Stage3_Python_implementation/Screenshot%202026-10-30%20223655.png)
+
+![Python Visualization 2](Ardunio/Stage3_Python_implementation/Screenshot%202026-10-30%20223921.png)
 Python libraries:
 
 - PySerial
